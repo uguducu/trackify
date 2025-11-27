@@ -416,3 +416,8 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Secrets
+backend/LogMonitoring.API/appsettings.json
+backend/LogMonitoring.API/appsettings.Development.json
+.env.docker
